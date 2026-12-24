@@ -1,8 +1,10 @@
-# Free Review
+# Anki Cram
 
-Anki addon that starts a practice session of **every seen card** in a deck and its subdecks. New cards stay out. Again, Hard, Good, and Easy do not change due dates, intervals, ease, reps, or lapses. Optional struggle tracking is off until you turn it on.
+Anki Cram is an Anki add-on that starts a practice session of **every seen card** in a deck and its subdecks. New cards stay out. Again, Hard, Good, and Easy do not change due dates, intervals, ease, reps, or lapses. Optional struggle tracking is off until you turn it on.
 
 This is the same idea as Custom Study / a filtered deck with **Reschedule cards based on my answers in this deck** turned off.
+
+The public project name and this repository are **Anki Cram** ([github.com/jx-zheng/anki-cram](https://github.com/jx-zheng/anki-cram)). Inside Anki the add-on still appears as **Free Review**: that is the `name` in `manifest.json`, the label on menus and dialogs, and the temporary filtered deck name (`Free Review - <deck>`). Those in-Anki strings are unchanged.
 
 ## What it does
 
